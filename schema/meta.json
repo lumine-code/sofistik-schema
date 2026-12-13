@@ -1,6 +1,6 @@
 {
   "formatVersion": 2,
-  "versions": ["2018", "2020", "2022", "2023", "2024", "2025", "2026"],
+  "versions": ["2018", "2020", "2022", "2023", "2024", "2025", "2026", "2027"],
   "languages": ["de", "en"],
   "sourceModuleAliases": {
     "DBIN": "DBINFO",
@@ -1857,14 +1857,14 @@
           },
           {
             "file": "aqua.err",
-            "bytes": 116975,
-            "sha256": "4b45ba360dc125a314db6794956f4890ee162588bcdd5175bfc817784e05b94f",
+            "bytes": 119484,
+            "sha256": "4f09f35cb601911f854c775bed0f1e805daf25d5500bb36447fef11f42cdae64",
             "catalogueVersion": "190070"
           },
           {
             "file": "ase.err",
-            "bytes": 303511,
-            "sha256": "f5d53d1ce4a0260d11b6640d9fac1c76d107db2c3a0f75badea12f7d813a4501",
+            "bytes": 303835,
+            "sha256": "cc352530afb7a8b19ad399019812e6201b115d67f4dca8434967c0b2c2c26482",
             "catalogueVersion": "200070"
           },
           {
@@ -1881,8 +1881,8 @@
           },
           {
             "file": "bemess.err",
-            "bytes": 223431,
-            "sha256": "e8e2bf8748fd4ea187965f4b35e603695c7a336833c27298b9c1fcdcaa800412",
+            "bytes": 223691,
+            "sha256": "111f2319242c72b31e8cb2341ed7d5e52c4c50957a6e8ee0648aadc609e87dce",
             "catalogueVersion": "200070"
           },
           {
@@ -1893,8 +1893,8 @@
           },
           {
             "file": "composite.err",
-            "bytes": 38455,
-            "sha256": "31c4fe41bb6fd9c59cffebc1156f6448dda291f294ffee0e7419322a215ed598",
+            "bytes": 56937,
+            "sha256": "b6ba8bd0f043fef7cc282c1a6040c622a115f113a5af7f6dbd1cb10bc8ebbf7c",
             "catalogueVersion": "211122"
           },
           {
@@ -1911,8 +1911,8 @@
           },
           {
             "file": "csm.err",
-            "bytes": 159641,
-            "sha256": "cb7bbed63972d4f3fbee3333f0d502a1c73219856426ed2aea7b87ebde5437e7",
+            "bytes": 159794,
+            "sha256": "8c7285fa0b87c7d9bafd127a7cc4411ddbd05071f6236b204d3ed9b268aad5da",
             "catalogueVersion": "200070"
           },
           {
@@ -2013,8 +2013,8 @@
           },
           {
             "file": "hase.err",
-            "bytes": 32154,
-            "sha256": "d26e621dec87ffd1834928a5dcaefb6573ac1f78051d046a052976786945794c",
+            "bytes": 32423,
+            "sha256": "1a835897252cb96502a4ebe8619d97ff8baef518cd7e67e6b07e9efb9ee1df61",
             "catalogueVersion": "180033"
           },
           {
@@ -2031,8 +2031,8 @@
           },
           {
             "file": "maxima.err",
-            "bytes": 30688,
-            "sha256": "25334c5cdb8370c8e34e4ef3e576ca2985437259e828bade9eac6f124f1054c4",
+            "bytes": 31754,
+            "sha256": "7386b759f8c9a7dc0d3f81f1b937750ce874618fbf370ee8dfd418b632d63b0f",
             "catalogueVersion": "250370"
           },
           {
@@ -2169,8 +2169,8 @@
           },
           {
             "file": "tendon.err",
-            "bytes": 173932,
-            "sha256": "6bf824f7bea010f607014d2503aea90198e9730ed5a9191cd049c935d945a1e1",
+            "bytes": 174304,
+            "sha256": "77a0032a5273eedd606945ef66c9b76d1c9e4337a034a7cf71ce43500904d03a",
             "catalogueVersion": "200670"
           },
           {
@@ -2192,6 +2192,359 @@
             "catalogueVersion": "230023"
           }
         ]
+      },
+      "2027": {
+        "release": "2027",
+        "catalogues": [
+          {
+            "file": "aqb.err",
+            "bytes": 89088,
+            "sha256": "18e0e7245a965920050e140bfaa1e01c17a3741753b4ef5bf23f07604c4b3e07",
+            "catalogueVersion": "170033"
+          },
+          {
+            "file": "aqua.err",
+            "bytes": 125236,
+            "sha256": "df94eeff549a95e71548c94fdb6e11bfbd54a86f8e6bf1af6b39f5d88861a961",
+            "catalogueVersion": "190070"
+          },
+          {
+            "file": "ase.err",
+            "bytes": 304210,
+            "sha256": "99f460e257e71b43ac0bdac030a5c257e5ca18c0a702ed4bd23fbada82147d2c",
+            "catalogueVersion": "200070"
+          },
+          {
+            "file": "bdk.err",
+            "bytes": 41218,
+            "sha256": "34b7cf9e396ce42cba5efd6002ec5a92a10172d96752a3b3174666568d8112a0",
+            "catalogueVersion": "180050"
+          },
+          {
+            "file": "beam.err",
+            "bytes": 49757,
+            "sha256": "b0c843236b180fd182078b6f210621678b784f38ca8a395c3d063493de9e3aba",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "bemess.err",
+            "bytes": 227999,
+            "sha256": "67f4df1aa4df0ba692304efd324dd4da5b01ff193309ead48e85fff3e7b4b92c",
+            "catalogueVersion": "200070"
+          },
+          {
+            "file": "column.err",
+            "bytes": 24939,
+            "sha256": "12d810af7948acb1a567c5c4875340495b675d44599706e0be8a61fa512d3d59",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "composite.err",
+            "bytes": 57094,
+            "sha256": "bc768e5aac5a935ced049d2c13289e98bbc3cc6fc3031db1473b36940a0de2a6",
+            "catalogueVersion": "211122"
+          },
+          {
+            "file": "comrel.err",
+            "bytes": 108932,
+            "sha256": "8298e56a7f168baf036c140ccd1acee4e0154b8c5267e8319d43ab5f607ff841",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "csa.err",
+            "bytes": 4030,
+            "sha256": "ef22cb73b1639f7c10de834ef09127961eb29072d9890aa16378e78ad8fba9a9",
+            "catalogueVersion": "010170"
+          },
+          {
+            "file": "csm.err",
+            "bytes": 159794,
+            "sha256": "8c7285fa0b87c7d9bafd127a7cc4411ddbd05071f6236b204d3ed9b268aad5da",
+            "catalogueVersion": "200070"
+          },
+          {
+            "file": "dbinfo.err",
+            "bytes": 2080,
+            "sha256": "7f7c845a3733830f1bb92c4ed7ccfb2c4c1c0cf34fee148fd78ec17b8e4846c5",
+            "catalogueVersion": "120123"
+          },
+          {
+            "file": "dbmerg.err",
+            "bytes": 7701,
+            "sha256": "cb952dd0087b720c7ab647d159c7f09621515348130c12ebeda06c99c13f57b1",
+            "catalogueVersion": "180033"
+          },
+          {
+            "file": "dbprin.err",
+            "bytes": 27078,
+            "sha256": "de138528ad6be9cd4a0f0fa2a100986056a58caf1ed71cd7b06be4508e3ae93b",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "decreator.err",
+            "bytes": 2363,
+            "sha256": "79cab534196363f56045d4c56677192f4408e57771fbf05b77f61fe105a86dff",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "design.err",
+            "bytes": 3925,
+            "sha256": "6955760e8cbcfdf7c5b9bde5cb72507d41a5553183ea158be96d8cb704cf8f86",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "design_elements.err",
+            "bytes": 35794,
+            "sha256": "1e868cf4d8afd93c0437be1cc460bcb91096feddf5588db9be683974ca690d43",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "dolfyn.err",
+            "bytes": 4562,
+            "sha256": "4fe8c3a7062fd0bc47eec533869765b3994208c80625dacf541da40a6ced51a2",
+            "catalogueVersion": "111033"
+          },
+          {
+            "file": "dsync.err",
+            "bytes": 1101,
+            "sha256": "00e04c4382b677468e57de23c2016c6404e1e2f62a631ea06698e8ba59a7f465",
+            "catalogueVersion": "010170"
+          },
+          {
+            "file": "dyna.err",
+            "bytes": 38700,
+            "sha256": "705a30330b8865a32036f618e57f2909a40fe1fe28f7f9201030dcfa953af964",
+            "catalogueVersion": "170033"
+          },
+          {
+            "file": "dynr.err",
+            "bytes": 14993,
+            "sha256": "c2f5304ce58bab617b72d22c61d4354777e2820910ab285be4183d36f4c3537c",
+            "catalogueVersion": "180099"
+          },
+          {
+            "file": "ella.err",
+            "bytes": 36944,
+            "sha256": "6c389afe4b2f8afdb982e94a4f685a35a6e97a7f4c9cfb32ed20d175be5cd2b6",
+            "catalogueVersion": "160030"
+          },
+          {
+            "file": "feabench.err",
+            "bytes": 8608,
+            "sha256": "f789d7f9a8d6f0ce6157a1d846dd84ae57b2572eba65fb199a4928ee3c679f29",
+            "catalogueVersion": "010170"
+          },
+          {
+            "file": "feacheck.err",
+            "bytes": 7607,
+            "sha256": "0be82352dafdf8d49e72bd0c3523b036127cb206800f6dae940e6c156b8a69cf",
+            "catalogueVersion": "010170"
+          },
+          {
+            "file": "footing.err",
+            "bytes": 36961,
+            "sha256": "4dc9eab8ab59be0e1b4962dda7ef79aa5dd6688857770ffd3646dc6bf498a430",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "gks.err",
+            "bytes": 6266,
+            "sha256": "cc61a218d3a76e118d84bc1749a84f172c37adcd251d4ae4694ab206b6d43d60",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "gkx.err",
+            "bytes": 6709,
+            "sha256": "316c9e52d7174ef9e50d47fb02961407274d85590c0b1865463bb3181a3bb5b7",
+            "catalogueVersion": "102599"
+          },
+          {
+            "file": "hase.err",
+            "bytes": 32423,
+            "sha256": "1a835897252cb96502a4ebe8619d97ff8baef518cd7e67e6b07e9efb9ee1df61",
+            "catalogueVersion": "180033"
+          },
+          {
+            "file": "hydra.err",
+            "bytes": 18513,
+            "sha256": "a9b5aafba827f14d046ff55ea024592e2baf6fc02711028ee74c47dbb0aa06d1",
+            "catalogueVersion": "130033"
+          },
+          {
+            "file": "ifc_export.err",
+            "bytes": 673,
+            "sha256": "34bcc774552bfb0604927041a2f7637f94e20c3fe24b3eab7cc7c7ac84e9d364",
+            "catalogueVersion": "0000"
+          },
+          {
+            "file": "maxima.err",
+            "bytes": 32079,
+            "sha256": "0e0160bc8adb4e316521ff0d58b2a333482a1a22e888ef9b973a110579973ab4",
+            "catalogueVersion": "270070"
+          },
+          {
+            "file": "plbconverter.err",
+            "bytes": 2189,
+            "sha256": "fd9cbb0fc0de2fd6198fbe6260248abd661dc87718c11c6b7b7b0c9d934dcc6d",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "rely.err",
+            "bytes": 23003,
+            "sha256": "6730140b1b3390744efabb6a517b927fe882a1f3239bf5553ab4a394be7390ed",
+            "catalogueVersion": "180050"
+          },
+          {
+            "file": "results.err",
+            "bytes": 170353,
+            "sha256": "680811d9d4e6dc0dd589d7e2937512ba88a1a33fca9cb46dad8229a46a3ab1e3",
+            "catalogueVersion": "150550"
+          },
+          {
+            "file": "saf_export.err",
+            "bytes": 1054,
+            "sha256": "014ae790175b761ac179a6769741748ac8366b8d18c8b8fcdcdbf08a9c2ebd6b",
+            "catalogueVersion": "0000"
+          },
+          {
+            "file": "shearwall.err",
+            "bytes": 20478,
+            "sha256": "62eba5eafb31bcf933180c9a951be39b37e084281eda0a8f24499829d420fd74",
+            "catalogueVersion": "010170"
+          },
+          {
+            "file": "sir.err",
+            "bytes": 9479,
+            "sha256": "6419da3e97a655ee0b320aa439cff1c603329de90ba48c1f6ae8c3ef709a1d58",
+            "catalogueVersion": "160070"
+          },
+          {
+            "file": "slab.err",
+            "bytes": 3823,
+            "sha256": "ead10afe0f75e3b3a43fcc773f77b527513d72a322c0807af58674608e0b53a3",
+            "catalogueVersion": "2027"
+          },
+          {
+            "file": "sof_fea_analysis.err",
+            "bytes": 71016,
+            "sha256": "1bfc81432e5c3160ebebceaaa2a05f2102a59a0ad64720919f94bc3c33c97d14",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sof_fea_check.err",
+            "bytes": 12467,
+            "sha256": "64d8bf9d2b939bb43c1dbf013f450f6eaa5025accf4d02ccd98297dcfe18ce0e",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sof_fea_cs_analysis.err",
+            "bytes": 16701,
+            "sha256": "754c77ff2402f8b03d61a8bf9b6331b5833f946c632425893855dbf78f27a392",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sof_fea_loadcopy.err",
+            "bytes": 1268,
+            "sha256": "10bab3d42eaa30fd3c4fe6b3255bd3ac8ce1d97e5e85e0d1b62dcca32a6c4ff0",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sof_fea_member_design.err",
+            "bytes": 13639,
+            "sha256": "4767ca91012faeae6364685cfb71e566318beb688a3e021f9b049298caac6fd0",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sof_fea_performance_crit.err",
+            "bytes": 4115,
+            "sha256": "a32130ce8abe425ef6897654033242c66d8ba57878440bfe7ff8387269aaeadd",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sof_fea_storeys.err",
+            "bytes": 1687,
+            "sha256": "ce90a388b56692cd1c2cd25622b2332a03e0b7d5f76400a8c7a73cc89323eb21",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sof_print.err",
+            "bytes": 1045,
+            "sha256": "c9c96c2db0954c1a51de9fe9537052e76a2d8bdf0123f8f32c02ad9f7e528830",
+            "catalogueVersion": "010150"
+          },
+          {
+            "file": "sofiload.err",
+            "bytes": 84521,
+            "sha256": "05573e62458fc1a67cee326de420002870461d20e7e8d3ff2a4ae1e8cf93be86",
+            "catalogueVersion": "172050"
+          },
+          {
+            "file": "sofimsha.err",
+            "bytes": 50933,
+            "sha256": "2aaa36ce293398236864ec874b584ac3366634f8dee8ef6efe3e53d7fde36f03",
+            "catalogueVersion": "270070"
+          },
+          {
+            "file": "sofimshc.err",
+            "bytes": 72749,
+            "sha256": "37dfd79a0d6713755f29ed71e06d6f2a96ab3c16a06666d2a83b41dc79cb50f5",
+            "catalogueVersion": "270070"
+          },
+          {
+            "file": "sofistik.err",
+            "bytes": 241622,
+            "sha256": "892b06a3f7604c5aedc54c21680161719fc954d48b101cc6400c99eda10cf632",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "sofistik_leg.err",
+            "bytes": 102497,
+            "sha256": "dde10d302577c3cf09f5f8358b1109ff3c5602d6610df622e13779c2a4d3a3aa",
+            "catalogueVersion": ""
+          },
+          {
+            "file": "star2.err",
+            "bytes": 41056,
+            "sha256": "6d4d32fe4e057d4fb3fb77cc0b1402b4b7d09c6b58343fe44cad33dfbecfe55d",
+            "catalogueVersion": "160033"
+          },
+          {
+            "file": "talpa.err",
+            "bytes": 48158,
+            "sha256": "542fda396de21323ec87cd2fec97e67ca71ed1dc5069de8fc64ffd8cf49404f8",
+            "catalogueVersion": "180050"
+          },
+          {
+            "file": "template.err",
+            "bytes": 962,
+            "sha256": "b1367187c419151d2ac1f96d4600499bd339d65b26c789d83694cb89b9f2aaad",
+            "catalogueVersion": "120233"
+          },
+          {
+            "file": "tendon.err",
+            "bytes": 174666,
+            "sha256": "adb045ec617212260fcf0629848e0bcd90fc02d29e299e5bcde20c1b08a73c69",
+            "catalogueVersion": "200670"
+          },
+          {
+            "file": "textile.err",
+            "bytes": 12475,
+            "sha256": "f6a367afdd66a07cec7985e84b48d0f8f3fdb186c89b7b07c7bea33232c81aa8",
+            "catalogueVersion": "180033"
+          },
+          {
+            "file": "tunars.err",
+            "bytes": 1739,
+            "sha256": "b67568c36c2f3d6c45a0e152f0eaf31cb614a07426dabf8de1dcaebe0a9a7c52",
+            "catalogueVersion": "160033"
+          },
+          {
+            "file": "wing.err",
+            "bytes": 198261,
+            "sha256": "36cd4f3e1ed863c8f94710dc1dce0083baa537c95c68455e0d95e23480046d32",
+            "catalogueVersion": "230023"
+          }
+        ]
       }
     }
   },
@@ -2210,8 +2563,10 @@
     "2025.de": 0,
     "2025.en": 0,
     "2026.de": 0,
-    "2026.en": 0
+    "2026.en": 0,
+    "2027.de": 0,
+    "2027.en": 0
   },
-  "schemaDigest": "e6e6ad2fd9bf9da99b17e4e0ea4bea8c4089d52028d244c1584c7a445e18434a",
-  "grammarVocabularyDigest": "d77106a81beb9718078898bdae9802921670b05a5b26ef8629342c93af90650c"
+  "schemaDigest": "2a22da6c404f5a01484bb5dd173a57bb6135ff7521a8e5f71f7c14792e3d9664",
+  "grammarVocabularyDigest": "0b3163e57fe9219e2ccebddecbd307da942a8cf898a72ec4b69c8fbd4771c830"
 }

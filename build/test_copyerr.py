@@ -17,7 +17,7 @@ class CopierTests(unittest.TestCase):
     def test_uses_versions_from_the_data_manifest(self):
         self.assertEqual(
             copier.available_versions(),
-            ["2018", "2020", "2022", "2023", "2024", "2025", "2026"],
+            ["2018", "2020", "2022", "2023", "2024", "2025", "2026", "2027"],
         )
 
     def test_missing_source_does_not_delete_the_existing_cache(self):

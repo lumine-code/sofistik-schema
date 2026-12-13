@@ -3944,7 +3944,7 @@
       "DELT",
       ["AUTO"],
       "L0",
-      ["QUE0", "QUER"],
+      ["FIRS", "QUE0", "QUER"],
       "GRP",
       "TOLQ",
       "RICH",
@@ -5061,17 +5061,17 @@
       ["ALL"],
       "POS"
     ],
-    "CTRL": ["OPT", ["LCR", "WARN"], "VAL"],
+    "CTRL": ["OPT", ["CORE", "LCR", "LOG", "RTOL", "WARN"], "VAL"],
     "DBG": ["LVL", "X"],
     "SEL": ["NO", ["ALL"], "TYPE", ["DSLN"]],
     "SELP": ["XW", "FROM", "TO"],
     "TASK": [
       "TYPE",
-      ["BOND", "CRAC", "FATI", "MINR", "SLS", "ULS"],
+      ["BOND", "CRAC", "FATI", "MINR", "RDEF", "SLS", "ULS"],
       "CHEC",
-      ["BOT2", "BOTH", "ELA2", "ELAS", "PERM", "PLAS", "RARE"],
+      ["BOT2", "BOTH", "ELA2", "ELAS", "PERM", "PLAS", "RARE", "SLSB", "ULSB"],
       "OPT",
-      ["MNOF", "MNON"],
+      ["CHK", "DSGN", "MNOF", "MNON"],
       "TITL"
     ],
     "LC": [
@@ -5092,9 +5092,30 @@
       "GAMC",
       "GAMS",
       "GAM0",
-      "GAM1"
+      "GAM1",
+      "GAVS",
+      "GAVC"
     ],
     "RENV": ["LCR", "TITL"],
+    "MLAW": ["MODE", ["AUTO", "CRAC", "UNCR"]],
+    "EMOD": ["MAT", ["ALL"], "VAL", ["AUTO", "CDB", "CODE"]],
+    "COEF": ["KCR", "KSR", "KCP", "KSTU"],
+    "STUD": [
+      "NO",
+      "H",
+      "D",
+      "FU",
+      "S",
+      "NR",
+      "FROM",
+      "TO",
+      "ULIM",
+      "SMIN",
+      ["BRID", "BUIL"],
+      "SMAX",
+      ["BRID", "BUIL"],
+      "SSTP"
+    ],
     "ENDE": []
   },
   "CSA": {
@@ -5224,6 +5245,8 @@
         "EG",
         "EIGE",
         "EMOD",
+        "FEA",
+        "FEA2",
         "FILE",
         "GAMC",
         "GPCS",
@@ -5235,6 +5258,7 @@
         "LFBI",
         "LFEQ",
         "MAXI",
+        "MODE",
         "NBA",
         "NMAT",
         "PKIN",
@@ -5449,7 +5473,17 @@
       "TYP",
       ["ALLE", "DSLN", "FACH", "FEDE", "KNOT", "QUAD", "SEIL", "STAB"]
     ],
-    "EQLF": ["NR", ["CONT"], "TYP", ["F", "FREI", "G"], "FMIN", "FMAX", "USE"],
+    "EQLF": [
+      "NR",
+      ["CONT"],
+      "TYP",
+      ["F", "FREI", "G"],
+      "FMIN",
+      "FMAX",
+      "USE",
+      "PLOT",
+      "PLTT"
+    ],
     "EQUU": [
       "NR",
       "UX",
@@ -5615,6 +5649,7 @@
     ],
     "GAMT": ["TYP", "GAMU", "GAMF"],
     "BRIO": ["TYP"],
+    "FRE2": [],
     "FREI": ["SEE", "MS_", "CADI"]
   },
   "DBINFO": {
@@ -18243,6 +18278,7 @@
     "STEU": [
       "OPT",
       [
+        "ECHI",
         "FTTL",
         "OFFI",
         "OFFN",

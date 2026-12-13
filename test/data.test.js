@@ -28,6 +28,7 @@ test("publishes one complete release and language matrix", () => {
     "2024",
     "2025",
     "2026",
+    "2027",
   ]);
   assert.deepEqual(metadata.languages, ["de", "en"]);
   assert.match(metadata.schemaDigest, /^[a-f0-9]{64}$/);
@@ -110,6 +111,33 @@ test("binds contexts only to data that actually exists", () => {
   const german = data.forRelease("2024", "DE");
   assert.equal(german.getVersion(), "2024");
   assert.equal(german.getLanguage(), "de");
+});
+
+test("keeps the refreshed 2026 COMPOSITE commands separate from 2027 additions", () => {
+  const data = new SofistikSchemaProvider();
+  for (const [language, control] of [
+    ["en", "CTRL"],
+    ["de", "STEU"],
+  ]) {
+    const previous = data.forRelease("2026", language);
+    const current = data.forRelease("2027", language);
+    for (const schema of [previous, current]) {
+      assert.deepEqual(schema.getParamEnums("COMPOSITE", "MLAW", "MODE"), [
+        "AUTO",
+        "CRAC",
+        "UNCR",
+      ]);
+    }
+    assert.equal(previous.getCommandSchema("COMPOSITE", "RREF"), null);
+    assert.deepEqual(current.getCommandParams("COMPOSITE", "RREF"), ["LCR"]);
+    assert.equal(previous.getModuleKeywords("SLAB"), null);
+    assert.deepEqual(current.getCommandParams("SLAB", control), [
+      "OPT",
+      "VAL",
+      "V2",
+    ]);
+    assert.deepEqual(current.getParamEnums("SLAB", "TASK", "TYPE"), ["DEFL"]);
+  }
 });
 
 test("resolves public executable module aliases", () => {

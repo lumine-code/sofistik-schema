@@ -23,7 +23,7 @@ LANGUAGES = ("de", "en")
 UNIVERSAL_COMMANDS = {"de": "SEIT", "en": "PAGE"}
 # SOFiMSHC omits ECHO's value list from its .err catalogues. Section 3.9,
 # page 3-17 of sofimshc_1.pdf (3-17 / 3-18 in sofimshc_0.pdf) documents them in every
-# supported release (2018, 2020, 2022-2026). Keep the slot's native literal
+# supported release (2018, 2020, 2022-2027). Keep the slot's native literal
 # metadata: ECHO SYST also accepts a numeric bitmask.
 # https://docs.sofistik.com/2026/fea_pdf/sofimshc_1.pdf
 # https://docs.sofistik.com/2026/fea_pdf/sofimshc_0.pdf

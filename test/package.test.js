@@ -5,7 +5,7 @@ const os = require("node:os");
 const path = require("node:path");
 const test = require("node:test");
 
-const { repositoryRoot } = require("../lib/catalog");
+const { readMetadata, repositoryRoot } = require("../lib/catalog");
 
 function npm(arguments_, options = {}) {
   if (process.env.npm_execpath) {
@@ -58,7 +58,14 @@ test("packs and installs only the supported public library", () => {
     const packedPaths = pack.files.map((file) => file.path);
     assert.ok(packedPaths.includes("lib/index.js"));
     assert.ok(packedPaths.includes("schema/meta.json"));
-    assert.ok(packedPaths.includes("commands/sofistik.2026.en.json"));
+    const { versions, languages } = readMetadata(repositoryRoot);
+    for (const version of versions) {
+      for (const language of languages) {
+        const dataset = `sofistik.${version}.${language}.json`;
+        assert.ok(packedPaths.includes(`commands/${dataset}`));
+        assert.ok(packedPaths.includes(`schema/${dataset}`));
+      }
+    }
     assert.equal(
       packedPaths.some((file) => file.toLowerCase().endsWith(".err")),
       false,
@@ -67,7 +74,8 @@ test("packs and installs only the supported public library", () => {
       packedPaths.some((file) => file.startsWith("build/")),
       false,
     );
-    assert.ok(pack.unpackedSize < 50_000_000);
+    // Budget for two localized schemas and their keyword indexes per release.
+    assert.ok(pack.unpackedSize < versions.length * 7_500_000);
 
     const consumer = path.join(temporaryRoot, "consumer");
     fs.mkdirSync(consumer);
@@ -113,7 +121,7 @@ test("packs and installs only the supported public library", () => {
     assert.ok(
       installed
         .provider()
-        .forRelease("2026", "en")
+        .forRelease("2027", "en")
         .getModuleNames()
         .includes("DBMERG"),
     );

@@ -21944,7 +21944,7 @@
               "kind": "literal",
               "nativePrefix": "'",
               "dataTypeCode": "1001",
-              "enumValues": ["QUE0", "QUER"],
+              "enumValues": ["FIRS", "QUE0", "QUER"],
               "enumRedirect": null
             },
             {
@@ -30142,7 +30142,7 @@
               "kind": "keyword",
               "nativePrefix": "",
               "dataTypeCode": null,
-              "enumValues": ["LCR", "WARN"],
+              "enumValues": ["CORE", "LCR", "LOG", "RTOL", "WARN"],
               "enumRedirect": null
             },
             {
@@ -30255,7 +30255,15 @@
               "kind": "enum",
               "nativePrefix": "\"",
               "dataTypeCode": null,
-              "enumValues": ["BOND", "CRAC", "FATI", "MINR", "SLS", "ULS"],
+              "enumValues": [
+                "BOND",
+                "CRAC",
+                "FATI",
+                "MINR",
+                "RDEF",
+                "SLS",
+                "ULS"
+              ],
               "enumRedirect": null
             },
             {
@@ -30271,7 +30279,9 @@
                 "ELAS",
                 "PERM",
                 "PLAS",
-                "RARE"
+                "RARE",
+                "SLSB",
+                "ULSB"
               ],
               "enumRedirect": null
             },
@@ -30281,7 +30291,7 @@
               "kind": "keyword",
               "nativePrefix": "",
               "dataTypeCode": null,
-              "enumValues": ["MNOF", "MNON"],
+              "enumValues": ["CHK", "DSGN", "MNOF", "MNON"],
               "enumRedirect": null
             },
             {
@@ -30458,6 +30468,24 @@
               "dataTypeCode": null,
               "enumValues": [],
               "enumRedirect": null
+            },
+            {
+              "position": 6,
+              "name": "GAVS",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 7,
+              "name": "GAVC",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
             }
           ]
         }
@@ -30482,6 +30510,209 @@
               "kind": "comment",
               "nativePrefix": "`",
               "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            }
+          ]
+        }
+      ]
+    },
+    "MLAW": {
+      "forms": [
+        {
+          "slots": [
+            {
+              "position": 1,
+              "name": "MODE",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": ["AUTO", "CRAC", "UNCR"],
+              "enumRedirect": null
+            }
+          ]
+        }
+      ]
+    },
+    "EMOD": {
+      "forms": [
+        {
+          "slots": [
+            {
+              "position": 1,
+              "name": "MAT",
+              "kind": "literal",
+              "nativePrefix": "'",
+              "dataTypeCode": null,
+              "enumValues": ["ALL"],
+              "enumRedirect": null
+            },
+            {
+              "position": 2,
+              "name": "VAL",
+              "kind": "literal",
+              "nativePrefix": "'",
+              "dataTypeCode": "1090",
+              "enumValues": ["AUTO", "CDB", "CODE"],
+              "enumRedirect": null
+            }
+          ]
+        }
+      ]
+    },
+    "COEF": {
+      "forms": [
+        {
+          "slots": [
+            {
+              "position": 1,
+              "name": "KCR",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 2,
+              "name": "KSR",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 3,
+              "name": "KCP",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 4,
+              "name": "KSTU",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            }
+          ]
+        }
+      ]
+    },
+    "STUD": {
+      "forms": [
+        {
+          "slots": [
+            {
+              "position": 1,
+              "name": "NO",
+              "kind": "keyword",
+              "nativePrefix": "!",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 2,
+              "name": "H",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": "1011",
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 3,
+              "name": "D",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": "1011",
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 4,
+              "name": "FU",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": "1092",
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 5,
+              "name": "S",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": "1011",
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 6,
+              "name": "NR",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 7,
+              "name": "FROM",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": "1001",
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 8,
+              "name": "TO",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": "1001",
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 9,
+              "name": "ULIM",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 10,
+              "name": "SMIN",
+              "kind": "literal",
+              "nativePrefix": "'",
+              "dataTypeCode": "1011",
+              "enumValues": ["BRID", "BUIL"],
+              "enumRedirect": null
+            },
+            {
+              "position": 11,
+              "name": "SMAX",
+              "kind": "literal",
+              "nativePrefix": "'",
+              "dataTypeCode": "1011",
+              "enumValues": ["BRID", "BUIL"],
+              "enumRedirect": null
+            },
+            {
+              "position": 12,
+              "name": "SSTP",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": "1011",
               "enumValues": [],
               "enumRedirect": null
             }
@@ -31506,6 +31737,8 @@
                 "EG",
                 "EIGE",
                 "EMOD",
+                "FEA",
+                "FEA2",
                 "FILE",
                 "GAMC",
                 "GPCS",
@@ -31517,6 +31750,7 @@
                 "LFBI",
                 "LFEQ",
                 "MAXI",
+                "MODE",
                 "NBA",
                 "NMAT",
                 "PKIN",
@@ -32980,6 +33214,24 @@
               "dataTypeCode": null,
               "enumValues": [],
               "enumRedirect": null
+            },
+            {
+              "position": 6,
+              "name": "PLOT",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
+            },
+            {
+              "position": 7,
+              "name": "PLTT",
+              "kind": "keyword",
+              "nativePrefix": "",
+              "dataTypeCode": null,
+              "enumValues": [],
+              "enumRedirect": null
             }
           ]
         }
@@ -33854,7 +34106,7 @@
               "name": "DX",
               "kind": "keyword",
               "nativePrefix": "",
-              "dataTypeCode": "1001",
+              "dataTypeCode": null,
               "enumValues": [],
               "enumRedirect": null
             },
@@ -33863,7 +34115,7 @@
               "name": "DY",
               "kind": "keyword",
               "nativePrefix": "",
-              "dataTypeCode": "1001",
+              "dataTypeCode": null,
               "enumValues": [],
               "enumRedirect": null
             },
@@ -33872,7 +34124,7 @@
               "name": "DZ",
               "kind": "keyword",
               "nativePrefix": "",
-              "dataTypeCode": "1001",
+              "dataTypeCode": null,
               "enumValues": [],
               "enumRedirect": null
             },
@@ -35042,6 +35294,13 @@
               "enumRedirect": null
             }
           ]
+        }
+      ]
+    },
+    "FRE2": {
+      "forms": [
+        {
+          "slots": []
         }
       ]
     },
@@ -101806,6 +102065,7 @@
               "nativePrefix": "\"",
               "dataTypeCode": null,
               "enumValues": [
+                "ECHI",
                 "FTTL",
                 "OFFI",
                 "OFFN",
