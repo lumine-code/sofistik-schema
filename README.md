@@ -54,7 +54,7 @@ An offline dataset fallback belongs to the consumer's policy. Native database co
 
 The canonical schemas are committed under `schema/`. Run `npm run generate` to rebuild the compact command indexes, metadata and semantic digests.
 
-The 2026 and 2027 datasets come from SOFiSTiK 2026.8 and 2027.2 respectively. Both include the COMPOSITE material law commands. The SLAB module first appears in 2027. The release key is the four-digit year.
+Use the four-digit year as the release key. The 2026 and 2027 datasets include the COMPOSITE material law commands. The SLAB module first appears in 2027.
 
 Each schema slot retains its nativePrefix from the source catalogue before the marker is normalized into kind. An unmarked source slot has an empty string; a synthesized slot without source syntax has null. This preserves distinctions such as plain parameters versus ! identifiers and = fields without claiming that the marker alone defines a numeric type. Existing kind, units and enum metadata remain available alongside it.
 
